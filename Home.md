@@ -1,4 +1,4 @@
-Welcome to the LinguaCamp 2015 in Berlin wiki!
+# Welcome to the LinguaCamp 2015 in Berlin wiki!
 
 Some potential themes for the talks:
 - Designing a language learning massive online open course (MOOC)
