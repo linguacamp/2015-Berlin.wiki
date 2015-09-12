@@ -1,5 +1,5 @@
 ## Why
-This wiki allows you to engage in the Linguacamp conference
+This wiki allows you to contribute to the Linguacamp conference
 
 ## Linguacamp 2015 Berlin
 3rd & 4th october
