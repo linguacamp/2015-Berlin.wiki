@@ -9,7 +9,7 @@ This wiki allows you to contribute to the Linguacamp conference
 
 
 ## More info
-http://linguacamp.com
+[linguacamp.com](http://linguacamp.com)
 
 ## Twitter
 @linguacamps
