@@ -9,7 +9,8 @@ Linguacamp 2015
 [linguacamp2015.eventbrite.de](http://linguacamp2015.eventbrite.de)
 
 ## More info :: Mehr Info
-[linguacamp.com](http://linguacamp.com)
+- [linguacamp.com](http://linguacamp.com)
+- [facebook.com/linguacamps](https://www.facebook.com/linguacamps)
 
 ## Twitter
 @linguacamps
