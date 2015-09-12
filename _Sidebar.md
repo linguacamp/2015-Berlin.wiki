@@ -10,11 +10,5 @@ Linguacamp 2015
 
 ## More info :: Mehr Info
 - [linguacamp.com](http://linguacamp.com)
-- [facebook.com/linguacamps](https://www.facebook.com/linguacamps)
+- Facebook: [linguacamps](https://www.facebook.com/linguacamps)
 - Twitter: [@linguacamps](https://www.twitter.com/linguacamps)
-
-## Twitter
-@linguacamps
-
-## Facebook
-linguacamps
