@@ -1,5 +1,5 @@
-## Why
-This wiki allows you to contribute to the Linguacamp conference
+## What for? :: Wofür?
+This wiki allows you to contribute to the Linguacamp conference 2015
 
 ## Linguacamp 2015
 3rd & 4th october in Berlin
