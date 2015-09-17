@@ -1,6 +1,6 @@
 # Welcome to the LinguaCamp 2015 in Berlin wiki!
 
-## Some potential themes for the talks:
+## Some potential themes for the workshops:
 1. Babel Tower: challenges building a tower in different languages
 2. LMOOC : Designing a language learning massive open online course (MOOC)
 3. Methods to help effectively help refugees learn the local language
