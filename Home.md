@@ -1,4 +1,4 @@
-# Welcome to the LinguaCamp 2015 in Berlin wiki!
+# Welcome to the LinguaCamp 2015 Berlin Wiki!
 
 ## Some potential themes for the workshops:
 Learning by doing
